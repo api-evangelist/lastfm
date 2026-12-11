@@ -66,7 +66,7 @@
 
 Last.fm is the long-running music recommendation, scrobbling, and music-data service operated by CBS Interactive. Its Web Services 2.0 API (the AudioScrobbler API at ws.audioscrobbler.com/2.0/) exposes catalog data (artists, albums, tracks, tags), charts, geo-listening data, user listening history (recent tracks, top tracks/albums/artists, weekly charts), and the Scrobbling 2.0 write surface (track.scrobble, track.updateNowPlaying, track.love). Every operation is dispatched through a single endpoint via the `method` parameter (e.g. `method=user.getRecentTracks`). Authentication uses an API key for reads and a signed (`api_sig`) session-key flow for writes. The API is free for non-commercial use; commercial use requires a separate agreement via partners@last.fm.
 
-**Areas:** Music · Audio · Scrobbling · Recommendations · Charts · Public APIs · AudioScrobbler
+**Areas:** Music · Audio · Scrobbling · Recommendations · Charts · Public APIs · Audio Scrobbler
 
 ## Last.fm on APIs.io
 
@@ -107,7 +107,7 @@ Multi-step workflows that chain operations into a business task.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Lastfm Agentic Access](https://apis.io/agentic-access/lastfm/lastfm-agentic-access/)
+- [Last.fm Agentic Access](https://apis.io/agentic-access/lastfm/lastfm-agentic-access/)
 
 #### JSON Schema (8)
 
@@ -126,9 +126,9 @@ The data models the API reads and writes.
 
 Data models expressed in JSON Structure.
 
-- [Lastfm Album Structure](https://apis.io/json-structure/lastfm/lastfm-album-structure/)
-- [Lastfm Artist Structure](https://apis.io/json-structure/lastfm/lastfm-artist-structure/)
-- [Lastfm Track Structure](https://apis.io/json-structure/lastfm/lastfm-track-structure/)
+- [Last.fm Album Structure](https://apis.io/json-structure/lastfm/lastfm-album-structure/)
+- [Last.fm Artist Structure](https://apis.io/json-structure/lastfm/lastfm-artist-structure/)
+- [Last.fm Track Structure](https://apis.io/json-structure/lastfm/lastfm-track-structure/)
 
 #### JSON-LD (1)
 
@@ -147,12 +147,12 @@ The provider's domain terms, defined.
 Example requests and responses.
 
 - [Artist Getinfo Response](https://apis.io/examples/lastfm/artist-getInfo-response/)
-- [Lastfm Album Getinfo Example](https://apis.io/examples/lastfm/lastfm-album-getinfo-example/)
-- [Lastfm Artist Getinfo Example](https://apis.io/examples/lastfm/lastfm-artist-getinfo-example/)
-- [Lastfm Chart Gettopartists Example](https://apis.io/examples/lastfm/lastfm-chart-gettopartists-example/)
-- [Lastfm Track Getinfo Example](https://apis.io/examples/lastfm/lastfm-track-getinfo-example/)
-- [Lastfm Track Scrobble Example](https://apis.io/examples/lastfm/lastfm-track-scrobble-example/)
-- [Lastfm User Getrecenttracks Example](https://apis.io/examples/lastfm/lastfm-user-getrecenttracks-example/)
+- [Last.fm Album Getinfo Example](https://apis.io/examples/lastfm/lastfm-album-getinfo-example/)
+- [Last.fm Artist Getinfo Example](https://apis.io/examples/lastfm/lastfm-artist-getinfo-example/)
+- [Last.fm Chart Gettopartists Example](https://apis.io/examples/lastfm/lastfm-chart-gettopartists-example/)
+- [Last.fm Track Getinfo Example](https://apis.io/examples/lastfm/lastfm-track-getinfo-example/)
+- [Last.fm Track Scrobble Example](https://apis.io/examples/lastfm/lastfm-track-scrobble-example/)
+- [Last.fm User Getrecenttracks Example](https://apis.io/examples/lastfm/lastfm-user-getrecenttracks-example/)
 - [Track Scrobble Request](https://apis.io/examples/lastfm/track-scrobble-request/)
 - [User Getrecenttracks Response](https://apis.io/examples/lastfm/user-getRecentTracks-response/)
 
@@ -183,26 +183,26 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Lastfm Authentication](https://apis.io/security/lastfm/lastfm-authentication/)
-- [Lastfm Domain Security](https://apis.io/security/lastfm/lastfm-domain-security/)
+- [Last.fm Authentication](https://apis.io/security/lastfm/lastfm-authentication/)
+- [Last.fm Domain Security](https://apis.io/security/lastfm/lastfm-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Lastfm Plans Pricing](https://apis.io/plans/lastfm/lastfm-plans-pricing/)
+- [Last.fm Plans Pricing](https://apis.io/plans/lastfm/lastfm-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Lastfm Rate Limits](https://apis.io/rate-limits/lastfm/lastfm-rate-limits/)
+- [Last.fm Rate Limits](https://apis.io/rate-limits/lastfm/lastfm-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Lastfm Finops](https://apis.io/finops/lastfm/lastfm-finops/)
+- [Last.fm Finops](https://apis.io/finops/lastfm/lastfm-finops/)
 
 ## Where to find this API
 
@@ -213,7 +213,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Getting started](https://www.last.fm/api/intro)
 - [API reference](https://www.last.fm/api/intro)
 - [Support](https://support.last.fm)
-- [Blog](https://www.last.fm/blog)
+- [Blog](https://blog.last.fm/)
 - [Terms of service](https://www.last.fm/api/tos)
 - [Privacy policy](https://www.last.fm/legal/privacy)
 - [GitHub](https://github.com/lastfm)
@@ -221,18 +221,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 54.2** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 55.8** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 62.7 |
+| Contract quality | 68.3 |
 | Contract governance | 27.3 |
-| Operational transparency | 26.3 |
+| Operational transparency | 26.2 |
 | Developer ergonomics | 72.6 |
-| Access clarity | 50.0 |
+| Access clarity | 55.3 |
 
-**Agent readiness 23.7** — agent-aware
+**Agent readiness 27.2** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -242,8 +242,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | documented (partial credit) |
-| OpenAPI Examples | documented (partial credit) |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -257,8 +257,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/lastfm/](https://apis.io/providers/lastfm/).
 
